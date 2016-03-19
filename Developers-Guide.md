@@ -1,6 +1,7 @@
 ## Development workflow 
 In order to contribute to Project Unify, you need to follow these steps:
 
+1. Ensure you have the project up and running in your machine. 
 1. Check Pivotal Tracker and press ”Start” on wherever story you want to start working on 
 2. Fork the repo
 3. Clone locally
