@@ -7,8 +7,8 @@ In order to contribute to Project Unify, you need to follow these steps:
 4. Checkout feature branch 
 5. Do some programming magic
 6. Commit
-7. Pull from main repo to make sure you have the latest code and resolve conflicts, if any.
-8. Push to your forked repo 
+7. Push to your forked repo 
+8. Pull from main repo to make sure you have the latest code and resolve conflicts, if any.
 9. Create Pull Request to main repo 'develop' branch
 10. Update PT story with the PR#
 10. Wait for code review/feedback
