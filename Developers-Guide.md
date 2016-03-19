@@ -2,13 +2,12 @@
 In order to contribute to Project Unify, you need to follow these steps:
 
 1. Ensure you have the project up and running in your machine. If not, follow the [installation steps] (#installation)
-1. Check Pivotal Tracker and press ”Start” on wherever story you want to start working on 
-2. Fork the repo
-3. Clone locally
-4. Checkout the 'develop' branch and pull from main repo to make sure you have the latest code 
-5. Checkout feature branch 
-6. Do some programming magic
-7. Commit
+2. Check Pivotal Tracker and press ”Start” on wherever story you want to start working on 
+3. Checkout the 'develop' branch and pull from main repo to make sure you have the latest code 
+4. Checkout feature branch 
+5. Do some programming magic
+6. Commit
+7. Pull from main repo to make sure you have the latest code and resolve conflicts, if any.
 8. Push to your forked repo 
 9. Create Pull Request to main repo 'develop' branch
 10. Update PT story with the PR#
