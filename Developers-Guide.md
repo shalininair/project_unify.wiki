@@ -1,17 +1,41 @@
+## Development workflow 
+
+1. Check Pivotal Tracker and press ”Start” on wherever story you want to start working on 
+2. Fork the repo
+3. Clone locally
+4. Checkout the 'develop' branch and pull from main repo to make sure you have the latest code 
+5. Checkout feature branch 
+6. Do some programming magic
+7. Commit
+8. Push to your forked repo 
+9. Create Pull Request to main repo 'develop' branch
+10. Update PT story with PR#
+10. Wait for code review/feedback
+11. See your code being merged in 
+12. Celebrate and move on to the next feature!!
+
 ## Installation
 
 In order to get up and running with Project Unity, you need to follow these steps:
 - [Set Up your development environment](#prepare-your-development-environment)
   Currently we have instructions for
+    - [Pivotal Tracker](#Pivotal-Tracker) 
     - [c9.io](#setup-on-c9.io)
     - [OSX](#setup-on-osx)
 - [Clone the github repo to your machine](#github)
 
 ### Prepare your Development Environment
 
+#### Pivotal Tracker
+You should sign up to [agileventures.slack.com] and in slack, access the project_unify channel.
+This is the slack channel used for all communication related to the project. 
+1. Request Thomas Ochman/ Sam Joseph for access to the project on Pivotal Tracker.
+
 #### Setup on c9.io
-1. Create a new workspace using the "Custom" template and let c9 create your instance.
-2. postgres is already installed in all c9 instances, but you have to configure it:
+You should fork the repo under your own username in Git.
+1. In c9.io, create a new workspace, provide your forked repo name to "Clone from Git or Mercurial URL" 
+2. Select the "Custom" template and let c9 create your instance.
+3. postgres is already installed in all c9 instances, but you have to configure it:
     1. `sudo sed -i 's/local[ ]*all[ ]*postgres[ ]*peer/local all postgres peer map=basic/' /etc/postgresql/9.3/main/pg_hba.conf`
     2. `sudo sed -i "$ a\basic $USER postgres" /etc/postgresql/9.3/main/pg_ident.conf`
     3. `sudo /etc/init.d/postgresql restart`
@@ -86,11 +110,16 @@ In order to get up and running with Project Unity, you need to follow these step
 
 ***
 ### GitHub
-To begin with, you should fork the repo under your own username.
+If you have cloned your repo in c9, ignore step 1 
+
+1.To begin with, you should fork the repo under your own username.
 This is your own repo where you will push code you work on (unless you create additional feature branches off of this)
 Once your chosen development environment is prepared, you will need to get the repo to your machine as follows:
 
-1. `git clone git@github.com:<yourusername>/project_unify.git`
+  ```shell
+  $ git clone git@github.com:<yourusername>/project_unify.git
+  ```
+  
 2. Add an upstream remote to the main Unify repo from the repository directory: 
 
   ```shell
